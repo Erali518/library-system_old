@@ -1,1 +1,1 @@
-MAX_LOANS = 3
+MAX_LOANS = 5
